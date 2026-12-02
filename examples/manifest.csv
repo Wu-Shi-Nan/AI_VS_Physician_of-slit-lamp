@@ -1,0 +1,19 @@
+image_id,primary_label
+demo-01,Normal
+demo-02,Cataract
+demo-03,Pinguecula
+demo-04,Pterygium
+demo-05,Corneal/conjunctival mass
+demo-06,Trichiasis
+demo-07,Pigmented nevus
+demo-08,Conjunctivitis
+demo-09,Keratitis
+demo-10,Conjunctival hyperemia
+demo-11,Corneal dystrophy
+demo-12,Corneal opacity/scar
+demo-13,Subconjunctival hemorrhage
+demo-14,Pseudophakia
+demo-15,Conjunctival cyst
+demo-16,Lens dislocation
+demo-17,Eyelid mass
+demo-18,Normal
