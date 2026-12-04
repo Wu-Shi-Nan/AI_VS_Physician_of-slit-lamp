@@ -1,4 +1,4 @@
-# General-Purpose Artificial Intelligence Models vs Ophthalmologists on Slit-Lamp Images
+# Slit-Lamp Image Recognition by General-Purpose Multimodal Artificial Intelligence Models and Ophthalmologists
 
 This repository implements the slit-lamp image assessment and the primary-label inclusion analyses in Tables 1 and 2. Each image item has one primary reference label. A model or ophthalmologist can select up to four of the 17 findings. A response scores one hit when its selections include the primary reference label.
 
